@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#38BDF8" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="description" content="لعبة تعليمية عربية مرحة للبطل براء وأصدقائه خوخة وعمر وأنس، تعمل بدون إنترنت." />
+  <title>أبطال براء</title>
+
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
+  <link rel="apple-touch-icon" href="./icon-192.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;900&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- ===== HOME SCREEN ===== -->
+  <main id="home-screen" class="screen active" aria-label="الشاشة الرئيسية">
+    <div class="sky-backdrop" aria-hidden="true">
+      <div class="home-sun"></div>
+      <div class="home-cloud c1"></div>
+      <div class="home-cloud c2"></div>
+      <div class="home-cloud c3"></div>
+      <div class="home-hill h1"></div>
+      <div class="home-hill h2"></div>
+    </div>
+
+    <div class="home-content">
+      <!-- Top Title Row with Baraa avatar + Welcome speaker button -->
+      <header class="home-header">
+        <div class="hero-brand">
+          <div id="home-baraa-avatar" class="hero-avatar state-idle" aria-hidden="true"></div>
+          <div class="hero-titles">
+            <h1 id="app-title" class="app-title">أبطال براء</h1>
+            <p class="app-subtitle">يلا نلعب ونتعلم مع فريق الأبطال!</p>
+          </div>
+        </div>
+        <div class="home-header-actions">
+          <button id="welcome-speak-btn" class="circle-btn speaker-btn pulse-gentle" type="button" aria-label="تشغيل الترحيب">
+            <svg viewBox="0 0 24 24" class="icon-svg" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="currentColor"></polygon>
+              <path d="M15.5 8.5a5 5 0 0 1 0 7"></path>
+              <path d="M19 5a10 10 0 0 1 0 14"></path>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- Companion Buddy Selector ("فريق الأبطال") -->
+      <section class="buddy-section" aria-label="فريق الأبطال">
+        <div class="section-pill-label">فَرِيقُ الأَبْطَال — اخْتَرْ رَفِيقَكَ:</div>
+        <div class="buddy-grid" role="radiogroup" aria-label="اختر رفيق اللعب">
+          <button class="buddy-pill" data-buddy="khoukha" type="button" role="radio" aria-checked="false">
+            <span class="buddy-avatar" data-avatar="khoukha"></span>
+            <span class="buddy-name" data-name-for="khoukha">خوخة</span>
+          </button>
+          <button class="buddy-pill" data-buddy="omar" type="button" role="radio" aria-checked="false">
+            <span class="buddy-avatar" data-avatar="omar"></span>
+            <span class="buddy-name" data-name-for="omar">عمر</span>
+          </button>
+          <button class="buddy-pill" data-buddy="anas" type="button" role="radio" aria-checked="false">
+            <span class="buddy-avatar" data-avatar="anas"></span>
+            <span class="buddy-name" data-name-for="anas">أنس</span>
+          </button>
+          <button class="buddy-pill selected" data-buddy="team" type="button" role="radio" aria-checked="true">
+            <span class="buddy-avatar team-avatar" data-avatar="team"></span>
+            <span class="buddy-name">كل الفريق</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 3 Large Visual Picture Mode Cards (No Reading Needed) -->
+      <section class="modes-grid" aria-label="أقسام اللعبة">
+        <button class="mode-card mode-animals" data-mode="animals" type="button">
+          <div class="mode-art" id="mode-art-animals" aria-hidden="true"></div>
+          <div class="mode-label">الحيوانات والفواكه</div>
+        </button>
+
+        <button class="mode-card mode-letters" data-mode="letters" type="button">
+          <div class="mode-art mode-letters-art" aria-hidden="true">
+            <span class="letter-tile lt1">أ</span>
+            <span class="letter-tile lt2">ب</span>
+            <span class="letter-tile lt3">خ</span>
+            <span class="letter-tile lt4">ع</span>
+          </div>
+          <div class="mode-label">الحروف الذكية</div>
+        </button>
+
+        <button class="mode-card mode-cn" data-mode="colors_numbers" type="button">
+          <div class="mode-art mode-cn-art" aria-hidden="true">
+            <span class="cn-dot d1">1</span>
+            <span class="cn-dot d2">2</span>
+            <span class="cn-dot d3">3</span>
+            <span class="cn-rainbow"></span>
+          </div>
+          <div class="mode-label">الألوان والأرقام</div>
+        </button>
+      </section>
+    </div>
+  </main>
+
+  <!-- ===== GAME SCREEN ===== -->
+  <section id="game-screen" class="screen" aria-label="شاشة اللعب">
+    <canvas id="game-canvas"></canvas>
+
+    <!-- Top HUD -->
+    <header class="game-hud">
+      <!-- Right side (RTL start): Home + Replay Speaker + Target Prompt Chip -->
+      <div class="hud-group hud-start">
+        <button id="home-btn" class="hud-circle-btn home-btn" type="button" aria-label="الرئيسية">
+          <svg viewBox="0 0 24 24" class="icon-svg" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 10.5L12 3l9 7.5"></path>
+            <path d="M5 10v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V10"></path>
+            <path d="M9 21v-6h6v6"></path>
+          </svg>
+        </button>
+
+        <button id="replay-prompt-btn" class="hud-circle-btn speaker-btn pulse-active" type="button" aria-label="إعادة السؤال">
+          <svg viewBox="0 0 24 24" class="icon-svg" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="currentColor"></polygon>
+            <path d="M15.5 8.5a5 5 0 0 1 0 7"></path>
+            <path d="M19 5a10 10 0 0 1 0 14"></path>
+          </svg>
+        </button>
+
+        <div id="prompt-chip" class="prompt-chip" aria-live="polite">
+          <span id="prompt-chip-text">هَيَّا نَبْدَأ!</span>
+        </div>
+      </div>
+
+      <!-- Center: Glowing Star Power Bar & Weapon Level -->
+      <div class="hud-center">
+        <div class="power-bar-card">
+          <div class="power-stars" id="power-stars" aria-label="شريط النجوم">
+            <span class="pstar" data-idx="0">★</span>
+            <span class="pstar" data-idx="1">★</span>
+            <span class="pstar" data-idx="2">★</span>
+          </div>
+          <div class="weapon-info">
+            <span id="weapon-badge" class="weapon-badge lv1">مسدس الفقاعات</span>
+            <span id="score-pill" class="score-pill">⭐ <b id="score-count">0</b></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Left side (RTL end): Subtle 3-second hold Parent Gear Button -->
+      <div class="hud-group hud-end">
+        <button id="parent-gear-btn" class="parent-gear-btn" type="button" aria-label="إعدادات الأهل (اضغط مطولاً ٣ ثوانٍ)">
+          <svg class="gear-ring" viewBox="0 0 56 56">
+            <circle class="gear-ring-bg" cx="28" cy="28" r="24"></circle>
+            <circle id="gear-ring-fill" class="gear-ring-fill" cx="28" cy="28" r="24"></circle>
+          </svg>
+          <svg class="gear-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Personalized Praise & Upgrade Pop-Up Banner -->
+    <div id="praise-banner" class="praise-banner" aria-live="polite" aria-hidden="true">
+      <div id="praise-avatar" class="praise-avatar"></div>
+      <div class="praise-copy">
+        <span id="praise-emoji" class="praise-emoji">⭐</span>
+        <span id="praise-text" class="praise-text"></span>
+      </div>
+    </div>
+
+    <!-- On-Screen Companion Sidekick Stage (bottom-right next to blaster) -->
+    <div id="companion-stage" class="companion-stage state-idle" aria-hidden="true">
+      <div id="companion-bubble" class="companion-bubble"></div>
+      <div id="companion-hearts" class="companion-hearts"></div>
+      <div id="companion-mates" class="companion-mates"></div>
+      <div id="companion-avatar" class="companion-avatar"></div>
+      <div id="companion-name-tag" class="companion-name-tag">خوخة</div>
+    </div>
+  </section>
+
+  <!-- ===== HIDDEN PARENT CONTROL PANEL ===== -->
+  <div id="parent-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="parent-modal-title" hidden>
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="parent-modal-title">لوحة تحكم الأهل ⚙️</h2>
+        <button id="parent-close-x" class="modal-close-btn" type="button" aria-label="إغلاق">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="form-grid">
+          <label class="form-field">
+            <span>اسم البطل</span>
+            <input id="setting-child-name" type="text" maxlength="16" value="براء" />
+          </label>
+          <label class="form-field">
+            <span>اسم الرفيقة (خوخة)</span>
+            <input id="setting-khoukha-name" type="text" maxlength="16" value="خوخة" />
+          </label>
+          <label class="form-field">
+            <span>اسم الأخ (عمر)</span>
+            <input id="setting-omar-name" type="text" maxlength="16" value="عمر" />
+          </label>
+          <label class="form-field">
+            <span>اسم الصديق (أنس)</span>
+            <input id="setting-anas-name" type="text" maxlength="16" value="أنس" />
+          </label>
+        </div>
+
+        <div class="setting-row">
+          <span class="setting-label">سرعة البالونات</span>
+          <div class="segmented" id="setting-speed-group" role="group" aria-label="سرعة البالونات">
+            <button type="button" data-speed="slow">بطيء جداً</button>
+            <button type="button" data-speed="medium" class="active">متوسط</button>
+            <button type="button" data-speed="fast">سريع</button>
+          </div>
+        </div>
+
+        <div class="setting-row">
+          <span class="setting-label">التلميحات البصرية للحروف (أ + 🦁)</span>
+          <label class="switch">
+            <input id="setting-letter-hints" type="checkbox" checked />
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <div class="setting-row">
+          <span class="setting-label">الموسيقى الخلفية الهادئة</span>
+          <label class="switch">
+            <input id="setting-bg-music" type="checkbox" checked />
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <div class="setting-actions-row">
+          <button id="test-audio-btn" class="action-btn btn-secondary" type="button">🔊 اختبار الصوت</button>
+          <button id="reset-defaults-btn" class="action-btn btn-ghost" type="button">استعادة الافتراضي</button>
+          <button id="save-settings-btn" class="action-btn btn-primary" type="button">حفظ وإغلاق</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== PORTRAIT ORIENTATION GUARD ===== -->
+  <div id="rotate-overlay" class="rotate-overlay" aria-live="polite">
+    <div class="rotate-card">
+      <div class="tablet-anim" aria-hidden="true">📱</div>
+      <p class="rotate-title">أَدِرِ الْجِهَازَ بِالْعَرْضِ لِلَّعِب!</p>
+      <p class="rotate-sub">اللعبة مصممة لشاشة التابلت الأفقية</p>
+    </div>
+  </div>
+
+  <!-- Classic defer scripts in strict dependency order -->
+  <script defer src="./js/data.js"></script>
+  <script defer src="./js/characters.js"></script>
+  <script defer src="./js/audio.js"></script>
+  <script defer src="./js/game.js"></script>
+  <script defer src="./js/ui.js"></script>
+</body>
+</html>

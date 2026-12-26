@@ -1,0 +1,850 @@
+{
+  "welcome": {
+    "file": "assets/audio/welcome.wav",
+    "text": "أهلاً يا براء! خوخة وعمر وأنس مستنيينك! يلا نلعب ونتعلم!"
+  },
+  "mode_animals": {
+    "file": "assets/audio/mode_animals.wav",
+    "text": "يلا نلعب مع الحيوانات والفواكه!"
+  },
+  "mode_letters": {
+    "file": "assets/audio/mode_letters.wav",
+    "text": "يلا نتعلم الحروف الشاطرة!"
+  },
+  "mode_colors_numbers": {
+    "file": "assets/audio/mode_colors_numbers.wav",
+    "text": "يلا نلعب مع الألوان والأرقام!"
+  },
+  "test_audio": {
+    "file": "assets/audio/test_audio.wav",
+    "text": "أهلاً! الصوت شغال زي الفل لبراء وأصحابه!"
+  },
+  "praise_dad_1": {
+    "file": "assets/audio/praise/praise_dad_1.wav",
+    "text": "شاطر يا براء! برافو عليك!"
+  },
+  "praise_khoukha": {
+    "file": "assets/audio/praise/praise_khoukha.wav",
+    "text": "بطل يا براء! خوخة بتسقفلك!"
+  },
+  "praise_omar": {
+    "file": "assets/audio/praise/praise_omar.wav",
+    "text": "يا سلام يا قمر! عمر فخور بيك!"
+  },
+  "praise_anas": {
+    "file": "assets/audio/praise/praise_anas.wav",
+    "text": "أحسنت يا بطل! أنس بيحييك!"
+  },
+  "praise_team": {
+    "file": "assets/audio/praise/praise_team.mp3",
+    "text": "ممتاز يا براء! كل الفريق بيحبك!"
+  },
+  "upgrade_stars": {
+    "file": "assets/audio/upgrade_stars.mp3",
+    "text": "واااو! المسدس كِبر وبقى أقوى بكتير!"
+  },
+  "upgrade_rainbow": {
+    "file": "assets/audio/upgrade_rainbow.mp3",
+    "text": "واااو! مدفع قوس قزح العملاق بقى جاهز يا بطل!"
+  },
+  "mega_celebration": {
+    "file": "assets/audio/mega_celebration.mp3",
+    "text": "برافو يا براء! احتفال كبير أوي لأشطر بطل!"
+  },
+  "easter_alif": {
+    "file": "assets/audio/easter_alif.mp3",
+    "text": "يا سلام! حرف الألف زي أنس!"
+  },
+  "easter_baa": {
+    "file": "assets/audio/easter_baa.mp3",
+    "text": "ده حرف الباء زي براء البطل!"
+  },
+  "easter_khaa": {
+    "file": "assets/audio/easter_khaa.mp3",
+    "text": "شاطر! حرف الخاء زي خوخة!"
+  },
+  "easter_ain": {
+    "file": "assets/audio/easter_ain.mp3",
+    "text": "برافو! حرف العين زي عمر!"
+  },
+  "prompt_item_rabbit": {
+    "file": "assets/audio/prompt_item_rabbit.mp3",
+    "text": "فين الأرنب يا براء؟"
+  },
+  "help_khoukha_rabbit": {
+    "file": "assets/audio/help_khoukha_rabbit.mp3",
+    "text": "خوخة عايزة الأرنب! يلا نلاقيه!"
+  },
+  "help_omar_rabbit": {
+    "file": "assets/audio/help_omar_rabbit.mp3",
+    "text": "عمر بيدوّر على الأرنب! فين الأرنب؟"
+  },
+  "help_anas_rabbit": {
+    "file": "assets/audio/help_anas_rabbit.mp3",
+    "text": "أنس بيحب الأرنب! فين الأرنب يا براء؟"
+  },
+  "wrong_item_rabbit": {
+    "file": "assets/audio/wrong_item_rabbit.mp3",
+    "text": "ده أرنب يا براء!"
+  },
+  "retry_item_rabbit": {
+    "file": "assets/audio/retry_item_rabbit.mp3",
+    "text": "يلا ندور على الأرنب!"
+  },
+  "prompt_item_lion": {
+    "file": "assets/audio/prompt_item_lion.mp3",
+    "text": "فين الأسد يا بطل؟"
+  },
+  "help_khoukha_lion": {
+    "file": "assets/audio/help_khoukha_lion.mp3",
+    "text": "خوخة عايزة الأسد! يلا نلاقيه!"
+  },
+  "help_omar_lion": {
+    "file": "assets/audio/help_omar_lion.mp3",
+    "text": "عمر بيدوّر على الأسد! فين الأسد؟"
+  },
+  "help_anas_lion": {
+    "file": "assets/audio/help_anas_lion.mp3",
+    "text": "أنس بيحب الأسد! فين الأسد يا براء؟"
+  },
+  "wrong_item_lion": {
+    "file": "assets/audio/wrong_item_lion.mp3",
+    "text": "ده أسد يا براء!"
+  },
+  "retry_item_lion": {
+    "file": "assets/audio/retry_item_lion.mp3",
+    "text": "يلا ندور على الأسد!"
+  },
+  "prompt_item_cat": {
+    "file": "assets/audio/prompt_item_cat.mp3",
+    "text": "فين القطة يا براء؟"
+  },
+  "help_khoukha_cat": {
+    "file": "assets/audio/help_khoukha_cat.mp3",
+    "text": "خوخة عايزة القطة! يلا نلاقيها!"
+  },
+  "help_omar_cat": {
+    "file": "assets/audio/help_omar_cat.mp3",
+    "text": "عمر بيدوّر على القطة! فين القطة؟"
+  },
+  "help_anas_cat": {
+    "file": "assets/audio/help_anas_cat.mp3",
+    "text": "أنس بيحب القطة! فين القطة يا براء؟"
+  },
+  "wrong_item_cat": {
+    "file": "assets/audio/wrong_item_cat.mp3",
+    "text": "دي قطة يا براء!"
+  },
+  "retry_item_cat": {
+    "file": "assets/audio/retry_item_cat.mp3",
+    "text": "يلا ندور على القطة!"
+  },
+  "prompt_item_camel": {
+    "file": "assets/audio/prompt_item_camel.mp3",
+    "text": "فين الجمل يا بطل؟"
+  },
+  "help_khoukha_camel": {
+    "file": "assets/audio/help_khoukha_camel.mp3",
+    "text": "خوخة عايزة الجمل! يلا نلاقيه!"
+  },
+  "help_omar_camel": {
+    "file": "assets/audio/help_omar_camel.mp3",
+    "text": "عمر بيدوّر على الجمل! فين الجمل؟"
+  },
+  "help_anas_camel": {
+    "file": "assets/audio/help_anas_camel.mp3",
+    "text": "أنس بيحب الجمل! فين الجمل يا براء؟"
+  },
+  "wrong_item_camel": {
+    "file": "assets/audio/wrong_item_camel.mp3",
+    "text": "ده جمل يا براء!"
+  },
+  "retry_item_camel": {
+    "file": "assets/audio/retry_item_camel.mp3",
+    "text": "يلا ندور على الجمل!"
+  },
+  "prompt_item_elephant": {
+    "file": "assets/audio/prompt_item_elephant.mp3",
+    "text": "فين الفيل يا براء؟"
+  },
+  "help_khoukha_elephant": {
+    "file": "assets/audio/help_khoukha_elephant.mp3",
+    "text": "خوخة عايزة الفيل! يلا نلاقيه!"
+  },
+  "help_omar_elephant": {
+    "file": "assets/audio/help_omar_elephant.mp3",
+    "text": "عمر بيدوّر على الفيل! فين الفيل؟"
+  },
+  "help_anas_elephant": {
+    "file": "assets/audio/help_anas_elephant.mp3",
+    "text": "أنس بيحب الفيل! فين الفيل يا براء؟"
+  },
+  "wrong_item_elephant": {
+    "file": "assets/audio/wrong_item_elephant.mp3",
+    "text": "ده فيل يا براء!"
+  },
+  "retry_item_elephant": {
+    "file": "assets/audio/retry_item_elephant.mp3",
+    "text": "يلا ندور على الفيل!"
+  },
+  "prompt_item_duck": {
+    "file": "assets/audio/prompt_item_duck.mp3",
+    "text": "فين البطة يا بطل؟"
+  },
+  "help_khoukha_duck": {
+    "file": "assets/audio/help_khoukha_duck.mp3",
+    "text": "خوخة عايزة البطة! يلا نلاقيها!"
+  },
+  "help_omar_duck": {
+    "file": "assets/audio/help_omar_duck.mp3",
+    "text": "عمر بيدوّر على البطة! فين البطة؟"
+  },
+  "help_anas_duck": {
+    "file": "assets/audio/help_anas_duck.mp3",
+    "text": "أنس بيحب البطة! فين البطة يا براء؟"
+  },
+  "wrong_item_duck": {
+    "file": "assets/audio/wrong_item_duck.mp3",
+    "text": "دي بطة يا براء!"
+  },
+  "retry_item_duck": {
+    "file": "assets/audio/retry_item_duck.mp3",
+    "text": "يلا ندور على البطة!"
+  },
+  "prompt_item_dog": {
+    "file": "assets/audio/prompt_item_dog.mp3",
+    "text": "فين الكلب يا براء؟"
+  },
+  "help_khoukha_dog": {
+    "file": "assets/audio/help_khoukha_dog.mp3",
+    "text": "خوخة عايزة الكلب! يلا نلاقيه!"
+  },
+  "help_omar_dog": {
+    "file": "assets/audio/help_omar_dog.mp3",
+    "text": "عمر بيدوّر على الكلب! فين الكلب؟"
+  },
+  "help_anas_dog": {
+    "file": "assets/audio/help_anas_dog.mp3",
+    "text": "أنس بيحب الكلب! فين الكلب يا براء؟"
+  },
+  "wrong_item_dog": {
+    "file": "assets/audio/wrong_item_dog.mp3",
+    "text": "ده كلب يا براء!"
+  },
+  "retry_item_dog": {
+    "file": "assets/audio/retry_item_dog.mp3",
+    "text": "يلا ندور على الكلب!"
+  },
+  "prompt_item_apple": {
+    "file": "assets/audio/prompt_item_apple.mp3",
+    "text": "فين التفاحة يا بطل؟"
+  },
+  "help_khoukha_apple": {
+    "file": "assets/audio/help_khoukha_apple.wav",
+    "text": "خوخة عايزة التفاحة! يلا نلاقيها!"
+  },
+  "help_omar_apple": {
+    "file": "assets/audio/help_omar_apple.mp3",
+    "text": "عمر بيدوّر على التفاحة! فين التفاحة؟"
+  },
+  "help_anas_apple": {
+    "file": "assets/audio/help_anas_apple.mp3",
+    "text": "أنس بيحب التفاحة! فين التفاحة يا براء؟"
+  },
+  "wrong_item_apple": {
+    "file": "assets/audio/wrong_item_apple.mp3",
+    "text": "دي تفاحة يا براء!"
+  },
+  "retry_item_apple": {
+    "file": "assets/audio/retry_item_apple.mp3",
+    "text": "يلا ندور على التفاحة!"
+  },
+  "prompt_item_banana": {
+    "file": "assets/audio/prompt_item_banana.mp3",
+    "text": "فين الموزة يا براء؟"
+  },
+  "help_khoukha_banana": {
+    "file": "assets/audio/help_khoukha_banana.mp3",
+    "text": "خوخة عايزة الموزة! يلا نلاقيها!"
+  },
+  "help_omar_banana": {
+    "file": "assets/audio/help_omar_banana.mp3",
+    "text": "عمر بيدوّر على الموزة! فين الموزة؟"
+  },
+  "help_anas_banana": {
+    "file": "assets/audio/help_anas_banana.mp3",
+    "text": "أنس بيحب الموزة! فين الموزة يا براء؟"
+  },
+  "wrong_item_banana": {
+    "file": "assets/audio/wrong_item_banana.mp3",
+    "text": "دي موزة يا براء!"
+  },
+  "retry_item_banana": {
+    "file": "assets/audio/retry_item_banana.mp3",
+    "text": "يلا ندور على الموزة!"
+  },
+  "prompt_item_orange": {
+    "file": "assets/audio/prompt_item_orange.mp3",
+    "text": "فين البرتقالة يا بطل؟"
+  },
+  "help_khoukha_orange": {
+    "file": "assets/audio/help_khoukha_orange.mp3",
+    "text": "خوخة عايزة البرتقالة! يلا نلاقيها!"
+  },
+  "help_omar_orange": {
+    "file": "assets/audio/help_omar_orange.mp3",
+    "text": "عمر بيدوّر على البرتقالة! فين البرتقالة؟"
+  },
+  "help_anas_orange": {
+    "file": "assets/audio/help_anas_orange.mp3",
+    "text": "أنس بيحب البرتقالة! فين البرتقالة يا براء؟"
+  },
+  "wrong_item_orange": {
+    "file": "assets/audio/wrong_item_orange.mp3",
+    "text": "دي برتقالة يا براء!"
+  },
+  "retry_item_orange": {
+    "file": "assets/audio/retry_item_orange.mp3",
+    "text": "يلا ندور على البرتقالة!"
+  },
+  "prompt_item_strawberry": {
+    "file": "assets/audio/prompt_item_strawberry.mp3",
+    "text": "فين الفراولة يا براء؟"
+  },
+  "help_khoukha_strawberry": {
+    "file": "assets/audio/help_khoukha_strawberry.mp3",
+    "text": "خوخة عايزة الفراولة! يلا نلاقيها!"
+  },
+  "help_omar_strawberry": {
+    "file": "assets/audio/help_omar_strawberry.mp3",
+    "text": "عمر بيدوّر على الفراولة! فين الفراولة؟"
+  },
+  "help_anas_strawberry": {
+    "file": "assets/audio/help_anas_strawberry.mp3",
+    "text": "أنس بيحب الفراولة! فين الفراولة يا براء؟"
+  },
+  "wrong_item_strawberry": {
+    "file": "assets/audio/wrong_item_strawberry.mp3",
+    "text": "دي فراولة يا براء!"
+  },
+  "retry_item_strawberry": {
+    "file": "assets/audio/retry_item_strawberry.mp3",
+    "text": "يلا ندور على الفراولة!"
+  },
+  "prompt_item_watermelon": {
+    "file": "assets/audio/prompt_item_watermelon.mp3",
+    "text": "فين البطيخ يا بطل؟"
+  },
+  "help_khoukha_watermelon": {
+    "file": "assets/audio/help_khoukha_watermelon.mp3",
+    "text": "خوخة عايزة البطيخ! يلا نلاقيه!"
+  },
+  "help_omar_watermelon": {
+    "file": "assets/audio/help_omar_watermelon.mp3",
+    "text": "عمر بيدوّر على البطيخ! فين البطيخ؟"
+  },
+  "help_anas_watermelon": {
+    "file": "assets/audio/help_anas_watermelon.mp3",
+    "text": "أنس بيحب البطيخ! فين البطيخ يا براء؟"
+  },
+  "wrong_item_watermelon": {
+    "file": "assets/audio/wrong_item_watermelon.mp3",
+    "text": "ده بطيخ يا براء!"
+  },
+  "retry_item_watermelon": {
+    "file": "assets/audio/retry_item_watermelon.mp3",
+    "text": "يلا ندور على البطيخ!"
+  },
+  "prompt_item_grapes": {
+    "file": "assets/audio/prompt_item_grapes.mp3",
+    "text": "فين العنب يا براء؟"
+  },
+  "help_khoukha_grapes": {
+    "file": "assets/audio/help_khoukha_grapes.mp3",
+    "text": "خوخة عايزة العنب! يلا نلاقيه!"
+  },
+  "help_omar_grapes": {
+    "file": "assets/audio/help_omar_grapes.mp3",
+    "text": "عمر بيدوّر على العنب! فين العنب؟"
+  },
+  "help_anas_grapes": {
+    "file": "assets/audio/help_anas_grapes.mp3",
+    "text": "أنس بيحب العنب! فين العنب يا براء؟"
+  },
+  "wrong_item_grapes": {
+    "file": "assets/audio/wrong_item_grapes.mp3",
+    "text": "ده عنب يا براء!"
+  },
+  "retry_item_grapes": {
+    "file": "assets/audio/retry_item_grapes.mp3",
+    "text": "يلا ندور على العنب!"
+  },
+  "prompt_item_carrot": {
+    "file": "assets/audio/prompt_item_carrot.mp3",
+    "text": "فين الجزرة يا بطل؟"
+  },
+  "help_khoukha_carrot": {
+    "file": "assets/audio/help_khoukha_carrot.mp3",
+    "text": "خوخة عايزة الجزرة! يلا نلاقيها!"
+  },
+  "help_omar_carrot": {
+    "file": "assets/audio/help_omar_carrot.mp3",
+    "text": "عمر بيدوّر على الجزرة! فين الجزرة؟"
+  },
+  "help_anas_carrot": {
+    "file": "assets/audio/help_anas_carrot.mp3",
+    "text": "أنس بيحب الجزرة! فين الجزرة يا براء؟"
+  },
+  "wrong_item_carrot": {
+    "file": "assets/audio/wrong_item_carrot.mp3",
+    "text": "دي جزرة يا براء!"
+  },
+  "retry_item_carrot": {
+    "file": "assets/audio/retry_item_carrot.mp3",
+    "text": "يلا ندور على الجزرة!"
+  },
+  "prompt_letter_alif": {
+    "file": "assets/audio/prompt_letter_alif.mp3",
+    "text": "فين حرف الألف يا براء؟"
+  },
+  "wrong_letter_alif": {
+    "file": "assets/audio/wrong_letter_alif.mp3",
+    "text": "ده حرف الألف يا براء!"
+  },
+  "retry_letter_alif": {
+    "file": "assets/audio/retry_letter_alif.mp3",
+    "text": "يلا ندور على حرف الألف!"
+  },
+  "prompt_letter_baa": {
+    "file": "assets/audio/prompt_letter_baa.mp3",
+    "text": "فين حرف الباء يا بطل؟"
+  },
+  "wrong_letter_baa": {
+    "file": "assets/audio/wrong_letter_baa.mp3",
+    "text": "ده حرف الباء يا براء!"
+  },
+  "retry_letter_baa": {
+    "file": "assets/audio/retry_letter_baa.mp3",
+    "text": "يلا ندور على حرف الباء!"
+  },
+  "prompt_letter_taa": {
+    "file": "assets/audio/prompt_letter_taa.mp3",
+    "text": "فين حرف التاء يا براء؟"
+  },
+  "wrong_letter_taa": {
+    "file": "assets/audio/wrong_letter_taa.mp3",
+    "text": "ده حرف التاء يا براء!"
+  },
+  "retry_letter_taa": {
+    "file": "assets/audio/retry_letter_taa.mp3",
+    "text": "يلا ندور على حرف التاء!"
+  },
+  "prompt_letter_thaa": {
+    "file": "assets/audio/prompt_letter_thaa.mp3",
+    "text": "فين حرف الثاء يا بطل؟"
+  },
+  "wrong_letter_thaa": {
+    "file": "assets/audio/wrong_letter_thaa.mp3",
+    "text": "ده حرف الثاء يا براء!"
+  },
+  "retry_letter_thaa": {
+    "file": "assets/audio/retry_letter_thaa.mp3",
+    "text": "يلا ندور على حرف الثاء!"
+  },
+  "prompt_letter_jeem": {
+    "file": "assets/audio/prompt_letter_jeem.mp3",
+    "text": "فين حرف الجيم يا براء؟"
+  },
+  "wrong_letter_jeem": {
+    "file": "assets/audio/wrong_letter_jeem.mp3",
+    "text": "ده حرف الجيم يا براء!"
+  },
+  "retry_letter_jeem": {
+    "file": "assets/audio/retry_letter_jeem.mp3",
+    "text": "يلا ندور على حرف الجيم!"
+  },
+  "prompt_letter_haa": {
+    "file": "assets/audio/prompt_letter_haa.mp3",
+    "text": "فين حرف الحاء يا بطل؟"
+  },
+  "wrong_letter_haa": {
+    "file": "assets/audio/wrong_letter_haa.mp3",
+    "text": "ده حرف الحاء يا براء!"
+  },
+  "retry_letter_haa": {
+    "file": "assets/audio/retry_letter_haa.mp3",
+    "text": "يلا ندور على حرف الحاء!"
+  },
+  "prompt_letter_khaa": {
+    "file": "assets/audio/prompt_letter_khaa.mp3",
+    "text": "فين حرف الخاء يا براء؟"
+  },
+  "wrong_letter_khaa": {
+    "file": "assets/audio/wrong_letter_khaa.mp3",
+    "text": "ده حرف الخاء يا براء!"
+  },
+  "retry_letter_khaa": {
+    "file": "assets/audio/retry_letter_khaa.mp3",
+    "text": "يلا ندور على حرف الخاء!"
+  },
+  "prompt_letter_dal": {
+    "file": "assets/audio/prompt_letter_dal.mp3",
+    "text": "فين حرف الدال يا بطل؟"
+  },
+  "wrong_letter_dal": {
+    "file": "assets/audio/wrong_letter_dal.mp3",
+    "text": "ده حرف الدال يا براء!"
+  },
+  "retry_letter_dal": {
+    "file": "assets/audio/retry_letter_dal.mp3",
+    "text": "يلا ندور على حرف الدال!"
+  },
+  "prompt_letter_raa": {
+    "file": "assets/audio/prompt_letter_raa.mp3",
+    "text": "فين حرف الراء يا براء؟"
+  },
+  "wrong_letter_raa": {
+    "file": "assets/audio/wrong_letter_raa.mp3",
+    "text": "ده حرف الراء يا براء!"
+  },
+  "retry_letter_raa": {
+    "file": "assets/audio/retry_letter_raa.mp3",
+    "text": "يلا ندور على حرف الراء!"
+  },
+  "prompt_letter_seen": {
+    "file": "assets/audio/prompt_letter_seen.mp3",
+    "text": "فين حرف السين يا بطل؟"
+  },
+  "wrong_letter_seen": {
+    "file": "assets/audio/wrong_letter_seen.mp3",
+    "text": "ده حرف السين يا براء!"
+  },
+  "retry_letter_seen": {
+    "file": "assets/audio/retry_letter_seen.mp3",
+    "text": "يلا ندور على حرف السين!"
+  },
+  "prompt_letter_sheen": {
+    "file": "assets/audio/prompt_letter_sheen.mp3",
+    "text": "فين حرف الشين يا براء؟"
+  },
+  "wrong_letter_sheen": {
+    "file": "assets/audio/wrong_letter_sheen.mp3",
+    "text": "ده حرف الشين يا براء!"
+  },
+  "retry_letter_sheen": {
+    "file": "assets/audio/retry_letter_sheen.mp3",
+    "text": "يلا ندور على حرف الشين!"
+  },
+  "prompt_letter_ain": {
+    "file": "assets/audio/prompt_letter_ain.mp3",
+    "text": "فين حرف العين يا بطل؟"
+  },
+  "wrong_letter_ain": {
+    "file": "assets/audio/wrong_letter_ain.mp3",
+    "text": "ده حرف العين يا براء!"
+  },
+  "retry_letter_ain": {
+    "file": "assets/audio/retry_letter_ain.mp3",
+    "text": "يلا ندور على حرف العين!"
+  },
+  "prompt_letter_faa": {
+    "file": "assets/audio/prompt_letter_faa.mp3",
+    "text": "فين حرف الفاء يا براء؟"
+  },
+  "wrong_letter_faa": {
+    "file": "assets/audio/wrong_letter_faa.mp3",
+    "text": "ده حرف الفاء يا براء!"
+  },
+  "retry_letter_faa": {
+    "file": "assets/audio/retry_letter_faa.mp3",
+    "text": "يلا ندور على حرف الفاء!"
+  },
+  "prompt_letter_qaf": {
+    "file": "assets/audio/prompt_letter_qaf.mp3",
+    "text": "فين حرف القاف يا بطل؟"
+  },
+  "wrong_letter_qaf": {
+    "file": "assets/audio/wrong_letter_qaf.mp3",
+    "text": "ده حرف القاف يا براء!"
+  },
+  "retry_letter_qaf": {
+    "file": "assets/audio/retry_letter_qaf.mp3",
+    "text": "يلا ندور على حرف القاف!"
+  },
+  "prompt_letter_kaf": {
+    "file": "assets/audio/prompt_letter_kaf.mp3",
+    "text": "فين حرف الكاف يا براء؟"
+  },
+  "wrong_letter_kaf": {
+    "file": "assets/audio/wrong_letter_kaf.mp3",
+    "text": "ده حرف الكاف يا براء!"
+  },
+  "retry_letter_kaf": {
+    "file": "assets/audio/retry_letter_kaf.mp3",
+    "text": "يلا ندور على حرف الكاف!"
+  },
+  "prompt_letter_lam": {
+    "file": "assets/audio/prompt_letter_lam.mp3",
+    "text": "فين حرف اللام يا بطل؟"
+  },
+  "wrong_letter_lam": {
+    "file": "assets/audio/wrong_letter_lam.mp3",
+    "text": "ده حرف اللام يا براء!"
+  },
+  "retry_letter_lam": {
+    "file": "assets/audio/retry_letter_lam.mp3",
+    "text": "يلا ندور على حرف اللام!"
+  },
+  "prompt_letter_meem": {
+    "file": "assets/audio/prompt_letter_meem.mp3",
+    "text": "فين حرف الميم يا براء؟"
+  },
+  "wrong_letter_meem": {
+    "file": "assets/audio/wrong_letter_meem.mp3",
+    "text": "ده حرف الميم يا براء!"
+  },
+  "retry_letter_meem": {
+    "file": "assets/audio/retry_letter_meem.mp3",
+    "text": "يلا ندور على حرف الميم!"
+  },
+  "prompt_letter_noon": {
+    "file": "assets/audio/prompt_letter_noon.mp3",
+    "text": "فين حرف النون يا بطل؟"
+  },
+  "wrong_letter_noon": {
+    "file": "assets/audio/wrong_letter_noon.mp3",
+    "text": "ده حرف النون يا براء!"
+  },
+  "retry_letter_noon": {
+    "file": "assets/audio/retry_letter_noon.mp3",
+    "text": "يلا ندور على حرف النون!"
+  },
+  "prompt_letter_ha": {
+    "file": "assets/audio/prompt_letter_ha.mp3",
+    "text": "فين حرف الهاء يا براء؟"
+  },
+  "wrong_letter_ha": {
+    "file": "assets/audio/wrong_letter_ha.mp3",
+    "text": "ده حرف الهاء يا براء!"
+  },
+  "retry_letter_ha": {
+    "file": "assets/audio/retry_letter_ha.mp3",
+    "text": "يلا ندور على حرف الهاء!"
+  },
+  "prompt_letter_waw": {
+    "file": "assets/audio/prompt_letter_waw.mp3",
+    "text": "فين حرف الواو يا بطل؟"
+  },
+  "wrong_letter_waw": {
+    "file": "assets/audio/wrong_letter_waw.mp3",
+    "text": "ده حرف الواو يا براء!"
+  },
+  "retry_letter_waw": {
+    "file": "assets/audio/retry_letter_waw.mp3",
+    "text": "يلا ندور على حرف الواو!"
+  },
+  "prompt_letter_yaa": {
+    "file": "assets/audio/prompt_letter_yaa.mp3",
+    "text": "فين حرف الياء يا براء؟"
+  },
+  "wrong_letter_yaa": {
+    "file": "assets/audio/wrong_letter_yaa.mp3",
+    "text": "ده حرف الياء يا براء!"
+  },
+  "retry_letter_yaa": {
+    "file": "assets/audio/retry_letter_yaa.mp3",
+    "text": "يلا ندور على حرف الياء!"
+  },
+  "prompt_cn_red": {
+    "file": "assets/audio/prompt_cn_red.mp3",
+    "text": "فين اللون الأحمر يا براء؟"
+  },
+  "wrong_cn_red": {
+    "file": "assets/audio/wrong_cn_red.mp3",
+    "text": "ده اللون الأحمر يا براء!"
+  },
+  "retry_cn_red": {
+    "file": "assets/audio/retry_cn_red.mp3",
+    "text": "يلا ندور على اللون الأحمر!"
+  },
+  "prompt_cn_blue": {
+    "file": "assets/audio/prompt_cn_blue.mp3",
+    "text": "فين اللون الأزرق يا براء؟"
+  },
+  "wrong_cn_blue": {
+    "file": "assets/audio/wrong_cn_blue.mp3",
+    "text": "ده اللون الأزرق يا براء!"
+  },
+  "retry_cn_blue": {
+    "file": "assets/audio/retry_cn_blue.mp3",
+    "text": "يلا ندور على اللون الأزرق!"
+  },
+  "prompt_cn_green": {
+    "file": "assets/audio/prompt_cn_green.mp3",
+    "text": "فين اللون الأخضر يا براء؟"
+  },
+  "wrong_cn_green": {
+    "file": "assets/audio/wrong_cn_green.mp3",
+    "text": "ده اللون الأخضر يا براء!"
+  },
+  "retry_cn_green": {
+    "file": "assets/audio/retry_cn_green.mp3",
+    "text": "يلا ندور على اللون الأخضر!"
+  },
+  "prompt_cn_yellow": {
+    "file": "assets/audio/prompt_cn_yellow.mp3",
+    "text": "فين اللون الأصفر يا براء؟"
+  },
+  "wrong_cn_yellow": {
+    "file": "assets/audio/wrong_cn_yellow.mp3",
+    "text": "ده اللون الأصفر يا براء!"
+  },
+  "retry_cn_yellow": {
+    "file": "assets/audio/retry_cn_yellow.mp3",
+    "text": "يلا ندور على اللون الأصفر!"
+  },
+  "prompt_cn_orange_color": {
+    "file": "assets/audio/prompt_cn_orange_color.mp3",
+    "text": "فين اللون البرتقالي يا براء؟"
+  },
+  "wrong_cn_orange_color": {
+    "file": "assets/audio/wrong_cn_orange_color.mp3",
+    "text": "ده اللون البرتقالي يا براء!"
+  },
+  "retry_cn_orange_color": {
+    "file": "assets/audio/retry_cn_orange_color.mp3",
+    "text": "يلا ندور على اللون البرتقالي!"
+  },
+  "prompt_cn_purple": {
+    "file": "assets/audio/prompt_cn_purple.mp3",
+    "text": "فين اللون البنفسجي يا براء؟"
+  },
+  "wrong_cn_purple": {
+    "file": "assets/audio/wrong_cn_purple.mp3",
+    "text": "ده اللون البنفسجي يا براء!"
+  },
+  "retry_cn_purple": {
+    "file": "assets/audio/retry_cn_purple.mp3",
+    "text": "يلا ندور على اللون البنفسجي!"
+  },
+  "prompt_cn_num_1": {
+    "file": "assets/audio/prompt_cn_num_1.mp3",
+    "text": "فين رقم واحد يا براء؟"
+  },
+  "wrong_cn_num_1": {
+    "file": "assets/audio/wrong_cn_num_1.mp3",
+    "text": "ده رقم واحد يا براء!"
+  },
+  "retry_cn_num_1": {
+    "file": "assets/audio/retry_cn_num_1.mp3",
+    "text": "يلا ندور على رقم واحد!"
+  },
+  "prompt_cn_num_2": {
+    "file": "assets/audio/prompt_cn_num_2.mp3",
+    "text": "فين رقم اتنين يا براء؟"
+  },
+  "wrong_cn_num_2": {
+    "file": "assets/audio/wrong_cn_num_2.mp3",
+    "text": "ده رقم اتنين يا براء!"
+  },
+  "retry_cn_num_2": {
+    "file": "assets/audio/retry_cn_num_2.mp3",
+    "text": "يلا ندور على رقم اتنين!"
+  },
+  "prompt_cn_num_3": {
+    "file": "assets/audio/prompt_cn_num_3.mp3",
+    "text": "فين رقم تلاتة يا براء؟"
+  },
+  "wrong_cn_num_3": {
+    "file": "assets/audio/wrong_cn_num_3.mp3",
+    "text": "ده رقم تلاتة يا براء!"
+  },
+  "retry_cn_num_3": {
+    "file": "assets/audio/retry_cn_num_3.mp3",
+    "text": "يلا ندور على رقم تلاتة!"
+  },
+  "prompt_cn_num_4": {
+    "file": "assets/audio/prompt_cn_num_4.mp3",
+    "text": "فين رقم أربعة يا براء؟"
+  },
+  "wrong_cn_num_4": {
+    "file": "assets/audio/wrong_cn_num_4.mp3",
+    "text": "ده رقم أربعة يا براء!"
+  },
+  "retry_cn_num_4": {
+    "file": "assets/audio/retry_cn_num_4.mp3",
+    "text": "يلا ندور على رقم أربعة!"
+  },
+  "prompt_cn_num_5": {
+    "file": "assets/audio/prompt_cn_num_5.mp3",
+    "text": "فين رقم خمسة يا براء؟"
+  },
+  "wrong_cn_num_5": {
+    "file": "assets/audio/wrong_cn_num_5.mp3",
+    "text": "ده رقم خمسة يا براء!"
+  },
+  "retry_cn_num_5": {
+    "file": "assets/audio/retry_cn_num_5.mp3",
+    "text": "يلا ندور على رقم خمسة!"
+  },
+  "prompt_cn_num_6": {
+    "file": "assets/audio/prompt_cn_num_6.mp3",
+    "text": "فين رقم ستة يا براء؟"
+  },
+  "wrong_cn_num_6": {
+    "file": "assets/audio/wrong_cn_num_6.mp3",
+    "text": "ده رقم ستة يا براء!"
+  },
+  "retry_cn_num_6": {
+    "file": "assets/audio/retry_cn_num_6.mp3",
+    "text": "يلا ندور على رقم ستة!"
+  },
+  "prompt_cn_num_7": {
+    "file": "assets/audio/prompt_cn_num_7.mp3",
+    "text": "فين رقم سبعة يا براء؟"
+  },
+  "wrong_cn_num_7": {
+    "file": "assets/audio/wrong_cn_num_7.mp3",
+    "text": "ده رقم سبعة يا براء!"
+  },
+  "retry_cn_num_7": {
+    "file": "assets/audio/retry_cn_num_7.mp3",
+    "text": "يلا ندور على رقم سبعة!"
+  },
+  "prompt_cn_num_8": {
+    "file": "assets/audio/prompt_cn_num_8.mp3",
+    "text": "فين رقم تمانية يا براء؟"
+  },
+  "wrong_cn_num_8": {
+    "file": "assets/audio/wrong_cn_num_8.mp3",
+    "text": "ده رقم تمانية يا براء!"
+  },
+  "retry_cn_num_8": {
+    "file": "assets/audio/retry_cn_num_8.mp3",
+    "text": "يلا ندور على رقم تمانية!"
+  },
+  "prompt_cn_num_9": {
+    "file": "assets/audio/prompt_cn_num_9.mp3",
+    "text": "فين رقم تسعة يا براء؟"
+  },
+  "wrong_cn_num_9": {
+    "file": "assets/audio/wrong_cn_num_9.mp3",
+    "text": "ده رقم تسعة يا براء!"
+  },
+  "retry_cn_num_9": {
+    "file": "assets/audio/retry_cn_num_9.mp3",
+    "text": "يلا ندور على رقم تسعة!"
+  },
+  "prompt_cn_num_10": {
+    "file": "assets/audio/prompt_cn_num_10.mp3",
+    "text": "فين رقم عشرة يا براء؟"
+  },
+  "wrong_cn_num_10": {
+    "file": "assets/audio/wrong_cn_num_10.mp3",
+    "text": "ده رقم عشرة يا براء!"
+  },
+  "retry_cn_num_10": {
+    "file": "assets/audio/retry_cn_num_10.mp3",
+    "text": "يلا ندور على رقم عشرة!"
+  }
+}

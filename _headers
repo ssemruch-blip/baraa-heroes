@@ -1,0 +1,8 @@
+/sw.js
+  Cache-Control: no-cache, no-store, must-revalidate
+/audio_manifest.json
+  Cache-Control: no-cache
+/assets/audio/*
+  Cache-Control: public, max-age=86400
+/*
+  X-Content-Type-Options: nosniff
